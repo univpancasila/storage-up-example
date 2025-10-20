@@ -2,7 +2,7 @@
 <html>
 
 <head>
-    <title>Uji Storage</title>
+    <title>Storage Up Example</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -137,8 +137,8 @@
 
 <body>
     <div class="container">
-        <h1>Uji Storage</h1>
-        <p>Uji Storage adalah aplikasi untuk mengelola storage.</p>
+        <h1>Storage Up Example</h1>
+        <p>Storage Up Example is an application for managing file storage.</p>
         @if (session('success'))
             <div class="alert alert-success">
                 {{ session('success') }}
